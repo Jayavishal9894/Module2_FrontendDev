@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h2>Student Portal</h2>
+        <nav>
+            <!-- Mobile placeholder (shown under 768px) - Step 25 -->
+            <span class="hamburger">&#9776;</span>
+            <!-- Full nav (shown at 768px and above) -->
+            <ul class="full-nav">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Courses</a></li>
+                <li><a href="#">Profile</a></li>
+                <li><a href="#">Grades</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section (Flexbox, column layout) -->
+        <section id="hero">
+            <h1>Welcome to the Student Portal</h1>
+            <p>Learn new skills and manage your academic journey with ease.</p>
+            <button>Explore Courses</button>
+        </section>
+
+        <!-- Student Stats Bar - Task 1, Step 18 -->
+        <section id="stats">
+            <div class="stat-box">
+                <h3>3</h3>
+                <p>Courses Enrolled</p>
+            </div>
+            <div class="stat-box">
+                <h3>3.8</h3>
+                <p>GPA</p>
+            </div>
+            <div class="stat-box">
+                <h3>6</h3>
+                <p>Semester</p>
+            </div>
+        </section>
+
+        <!-- Courses Section - CSS Grid layout, Task 2 -->
+        <section id="courses">
+            <h2>Available Courses</h2>
+
+            <div class="course-grid">
+                <article class="course-card">
+                    <h3>HTML5</h3>
+                    <p>Learn HTML fundamentals.</p>
+                    <span>Credits: 3</span>
+                </article>
+
+                <article class="course-card">
+                    <h3>CSS3</h3>
+                    <p>Design beautiful webpages.</p>
+                    <span>Credits: 4</span>
+                </article>
+
+                <article class="course-card">
+                    <h3>JavaScript</h3>
+                    <p>Create interactive websites.</p>
+                    <span>Credits: 5</span>
+                </article>
+
+                <!-- Step 22: two more cards added (total 5) -->
+                <article class="course-card">
+                    <h3>React</h3>
+                    <p>Build reusable UI components.</p>
+                    <span>Credits: 4</span>
+                </article>
+
+                <article class="course-card">
+                    <h3>Python</h3>
+                    <p>Programming fundamentals.</p>
+                    <span>Credits: 3</span>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Student Portal. All Rights Reserved.</p>
+    </footer>
+
+</body>
+
+</html>

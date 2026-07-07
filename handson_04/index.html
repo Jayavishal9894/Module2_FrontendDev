@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h2>Student Portal</h2>
+
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Courses</a></li>
+                <li><a href="#">Profile</a></li>
+                <li><a href="#">Grades</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section id="hero">
+
+            <h1 id="title">Welcome to the Student Portal</h1>
+
+            <p>
+                Learn new skills and manage your academic journey with ease.
+            </p>
+
+            <button id="exploreBtn">Explore Courses</button>>
+
+        </section>
+
+        <!-- Student Statistics -->
+        <section id="stats">
+
+            <div class="stat-box">
+                <h3>3</h3>
+                <p>Courses Enrolled</p>
+            </div>
+
+            <div class="stat-box">
+                <h3>3.8</h3>
+                <p>GPA</p>
+            </div>
+
+            <div class="stat-box">
+                <h3>6</h3>
+                <p>Semester</p>
+            </div>
+
+        </section>
+        
+
+        <section id="profile">
+
+    <h2>Student Profile</h2>
+
+    <form id="profileForm">
+
+        <label for="studentName">Student Name</label>
+        <input
+            type="text"
+            id="studentName"
+            placeholder="Enter your name"
+            required>
+
+        <label for="studentEmail">Email</label>
+        <input
+            type="email"
+            id="studentEmail"
+            placeholder="Enter your email"
+            required>
+
+        <button type="submit">
+            Save Profile
+        </button>
+
+    </form>
+
+    <p id="message"></p>
+
+</section>
+
+        <!-- Courses - Step 48: rendered only after fetchAllCourses() resolves -->
+        <section id="courses">
+
+            <h2>Available Courses</h2>
+
+            <!-- Step 48: loading message shown while the simulated fetch is pending -->
+            <p id="courses-loading">Loading courses...</p>
+
+            <div class="course-grid"></div>
+
+        </section>
+
+        <!-- Notifications - Task 2, Step 51 -->
+        <section id="notifications">
+
+            <h2>Notifications</h2>
+
+            <!-- Step 52: loading spinner -->
+            <p id="notifications-loading" class="hidden">Loading notifications...</p>
+
+            <!-- Step 53: user-friendly error message + Step 54: retry button -->
+            <div id="notifications-error" class="hidden">
+                <p>Something went wrong while loading notifications.</p>
+                <button id="retry-btn">Retry</button>
+            </div>
+
+            <div id="notification-list" class="notification-list"></div>
+
+            <!-- Step 53: button to demonstrate the 404 error-handling path on demand -->
+            <button id="simulate-error-btn">Simulate 404 Error</button>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Student Portal. All Rights Reserved.</p>
+    </footer>
+<!-- Step 55: Axios via CDN -->
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+
+</html>

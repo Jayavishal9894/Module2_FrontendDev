@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h2>Student Portal</h2>
+        <nav>
+            <span class="hamburger">&#9776;</span>
+            <ul class="full-nav">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Courses</a></li>
+                <li><a href="#">Profile</a></li>
+                <li><a href="#">Grades</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section id="hero">
+            <h1>Welcome to the Student Portal</h1>
+            <p>Learn new skills and manage your academic journey with ease.</p>
+            <button>Explore Courses</button>
+        </section>
+
+        <!-- Student Stats Bar -->
+        <section id="stats">
+            <div class="stat-box">
+                <h3>3</h3>
+                <p>Courses Enrolled</p>
+            </div>
+            <div class="stat-box">
+                <h3>3.8</h3>
+                <p>GPA</p>
+            </div>
+            <div class="stat-box">
+                <h3>6</h3>
+                <p>Semester</p>
+            </div>
+        </section>
+
+        <!-- Courses Section -->
+        <section id="courses">
+            <h2>Available Courses</h2>
+
+            <!-- Task 3, Step 40: search input -->
+            <input type="text" id="search-courses" placeholder="Search courses...">
+
+            <!-- Task 3, Step 42: sort button -->
+            <button id="sort-btn">Sort by Credits</button>
+
+            <!-- Task 2, Step 35: grid starts EMPTY, JS renders it -->
+            <div class="course-grid"></div>
+
+            <!-- Task 2, Step 39: dynamic total credits -->
+            <p id="total-credits"></p>
+
+            <!-- Task 3, Step 43: shows details of the clicked card -->
+            <div id="selected-course"></div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Student Portal. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Step: script type="module" so import/export works -->
+    <script type="module" src="script.js"></script>
+
+</body>
+
+</html>
